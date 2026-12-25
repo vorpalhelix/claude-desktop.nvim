@@ -143,7 +143,7 @@ function M.setup(palette, opts)
   hl("Conditional", { fg = p.pink, bold = bold_keywords })
   hl("Repeat", { fg = p.pink, bold = bold_keywords })
   hl("Label", { fg = p.pink })
-  hl("Operator", { fg = p.fg })
+  hl("Operator", { fg = p.orangy })
   hl("Keyword", { fg = p.pink, bold = bold_keywords })
   hl("Exception", { fg = p.pink, bold = bold_keywords })
 
@@ -233,7 +233,7 @@ function M.setup(palette, opts)
   hl("@constructor", { fg = p.lavender })
 
   -- Operators
-  hl("@operator", { fg = p.fg })
+  hl("@operator", { fg = p.orangy })
 
   -- Keywords
   hl("@keyword", { fg = p.pink, bold = bold_keywords })
@@ -315,7 +315,7 @@ function M.setup(palette, opts)
   hl("@lsp.type.method", { fg = p.bluegreen })
   hl("@lsp.type.namespace", { fg = p.lavender })
   hl("@lsp.type.number", { fg = p.yellow })
-  hl("@lsp.type.operator", { fg = p.fg })
+  hl("@lsp.type.operator", { fg = p.orangy })
   hl("@lsp.type.parameter", { fg = p.fg })
   hl("@lsp.type.property", { fg = p.red })
   hl("@lsp.type.string", { fg = p.fg })

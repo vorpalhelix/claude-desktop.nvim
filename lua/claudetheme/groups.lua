@@ -130,7 +130,7 @@ function M.setup(palette, opts)
   -----------------------------------------------------------------------------
   hl("Comment", { fg = p.comment, italic = italic_comments })
   hl("Constant", { fg = p.yellow })
-  hl("String", { fg = p.red })
+  hl("String", { fg = p.mutedgreen })
   hl("Character", { fg = p.yellow })
   hl("Number", { fg = p.yellow })
   hl("Boolean", { fg = p.pink, bold = bold_keywords })
@@ -189,7 +189,7 @@ function M.setup(palette, opts)
   hl("@module.builtin", { fg = p.lavender })
 
   -- Strings
-  hl("@string", { fg = p.red })
+  hl("@string", { fg = p.mutedgreen })
   hl("@string.documentation", { fg = p.comment })
   hl("@string.escape", { fg = p.orange })
   hl("@string.regexp", { fg = p.orange })

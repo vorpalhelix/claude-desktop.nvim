@@ -329,6 +329,7 @@ function M.setup(palette, opts)
   hl("@lsp.mod.readonly", { italic = false })
 
   hl("@lsp.typemod.function.defaultLibrary", { fg = p.bluegreen })
+  hl("@lsp.typemod.enumMember.defaultLibrary", { fg = p.fg })
   hl("@lsp.typemod.method.defaultLibrary", { fg = p.bluegreen })
   hl("@lsp.typemod.variable.defaultLibrary", { fg = p.cyan })
 

@@ -126,6 +126,7 @@ local claude_code = vim.tbl_extend("force", base, muted, {
   -- — e.g. functions stay on the 'purple' key, types/links on 'cyan'.
   red = "#e0685a",
   orange = "#e8924a",
+  orangy = "#c35e3c",
   yellow = "#d0a85a",
   green = "#6e9c4b",
   mutedgreen = "#739d76",

@@ -99,8 +99,8 @@ local vivid = {
 -- (never nil) — keeps groups.lua/plugins.lua working unchanged.
 local claude_code = vim.tbl_extend("force", base, muted, {
   -- Neutral-dark surfaces (sampled from the app)
-  bg = "#20201e",            -- main canvas
-  bg_dark = "#191917",       -- deeper: terminal black, fills
+  bg = "#1a1815",            -- main canvas
+  bg_dark = "#12110f",       -- deeper: terminal black, fills
   bg_float = "#262624",      -- floats/popups (lighter than canvas, like the app)
   bg_highlight = "#2a2a27",  -- cursorline
   bg_popup = "#262624",

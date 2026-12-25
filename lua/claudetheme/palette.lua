@@ -129,6 +129,7 @@ local claude_code = vim.tbl_extend("force", base, muted, {
   orangy = "#c35e3c",
   yellow = "#d0a85a",
   yellowy = "#cdaa7d", -- emacs burlywood3
+  sienna3 = "#cd6839",
   green = "#6e9c4b",
   mutedgreen = "#739d76",
   mint = "#5fc0a8",

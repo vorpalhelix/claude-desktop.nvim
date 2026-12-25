@@ -209,8 +209,8 @@ function M.setup(palette, opts)
   hl("@boolean", { fg = p.pink, bold = bold_keywords })
 
   -- Types
-  hl("@type", { fg = p.cyan })
-  hl("@type.builtin", { fg = p.cyan })
+  hl("@type", { fg = p.yellowy })
+  hl("@type.builtin", { fg = p.yellowy })
   hl("@type.definition", { fg = p.lavender })
   hl("@type.qualifier", { fg = p.pink, bold = bold_keywords })
 

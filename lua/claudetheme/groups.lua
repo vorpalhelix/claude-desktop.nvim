@@ -130,11 +130,11 @@ function M.setup(palette, opts)
   -----------------------------------------------------------------------------
   hl("Comment", { fg = p.comment, italic = italic_comments })
   hl("Constant", { fg = p.yellow })
-  hl("String", { fg = p.fg })
-  hl("Character", { fg = p.yellow })
-  hl("Number", { fg = p.yellow })
-  hl("Boolean", { fg = p.pink, bold = bold_keywords })
-  hl("Float", { fg = p.yellow })
+  hl("String", { fg = p.mutedgreen })
+  hl("Character", { fg = p.mutedgreen })
+  hl("Number", { fg = p.violet })
+  hl("Boolean", { fg = p.violet, bold = bold_keywords })
+  hl("Float", { fg = p.violet })
 
   hl("Identifier", { fg = p.fg })
   hl("Function", { fg = p.bluegreen })
@@ -202,15 +202,15 @@ function M.setup(palette, opts)
   hl("@character.special", { fg = p.orange })
 
   -- Numbers
-  hl("@number", { fg = p.yellow })
-  hl("@number.float", { fg = p.yellow })
+  hl("@number", { fg = p.violet })
+  hl("@number.float", { fg = p.violet })
 
   -- Booleans
   hl("@boolean", { fg = p.pink, bold = bold_keywords })
 
   -- Types
-  hl("@type", { fg = p.yellowy })
-  hl("@type.builtin", { fg = p.yellowy })
+  hl("@type", { fg = p.orangy })
+  hl("@type.builtin", { fg = p.orangy })
   hl("@type.definition", { fg = p.lavender })
   hl("@type.qualifier", { fg = p.pink, bold = bold_keywords })
 
@@ -314,24 +314,24 @@ function M.setup(palette, opts)
   hl("@lsp.type.macro", { fg = p.orange })
   hl("@lsp.type.method", { fg = p.bluegreen })
   hl("@lsp.type.namespace", { fg = p.lavender })
-  hl("@lsp.type.number", { fg = p.yellow })
+  hl("@lsp.type.number", { fg = p.violet })
   hl("@lsp.type.operator", { fg = p.orangy })
   hl("@lsp.type.parameter", { fg = p.fg })
-  hl("@lsp.type.property", { fg = p.sienna3 })
+  hl("@lsp.type.property", { fg = p.fg })
   hl("@lsp.type.string", { fg = p.fg })
-  hl("@lsp.type.struct", { fg = p.yellowy })
+  hl("@lsp.type.struct", { fg = p.orangy })
   hl("@lsp.type.type", { fg = p.yellowy })
   hl("@lsp.type.typeParameter", { fg = p.lavender })
   hl("@lsp.type.variable", { fg = p.fg })
 
-  hl("@lsp.mod.defaultLibrary", { fg = p.cyan2 })
+  hl("@lsp.mod.defaultLibrary", { fg = p.yellowy2 })
   hl("@lsp.mod.deprecated", { strikethrough = true })
   hl("@lsp.mod.readonly", { italic = false })
 
   hl("@lsp.typemod.function.defaultLibrary", { fg = p.bluegreen })
   hl("@lsp.typemod.enumMember.defaultLibrary", { fg = p.fg })
   hl("@lsp.typemod.method.defaultLibrary", { fg = p.bluegreen })
-  hl("@lsp.typemod.variable.defaultLibrary", { fg = p.cyan })
+  hl("@lsp.typemod.variable.defaultLibrary", { fg = p.yellowy2 })
 
   -----------------------------------------------------------------------------
   -- Diagnostics
